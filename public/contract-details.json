@@ -1,0 +1,102 @@
+{
+  "c1": {
+    "id": "c1",
+    "name": "MSA 2025",
+    "parties": "Microsoft & ABC Corp",
+    "start": "2023-01-01",
+    "expiry": "2025-12-31",
+    "status": "Active",
+    "risk": "Medium",
+    "clauses": [
+      {
+        "title": "Termination",
+        "summary": "90 days notice period required for contract termination.",
+        "confidence": 0.82
+      },
+      {
+        "title": "Liability Cap",
+        "summary": "Total liability limited to 12 months' fees.",
+        "confidence": 0.87
+      },
+      {
+        "title": "Data Protection",
+        "summary": "GDPR compliant data processing requirements.",
+        "confidence": 0.91
+      },
+      {
+        "title": "Service Level Agreement",
+        "summary": "99.9% uptime guarantee with penalty clauses.",
+        "confidence": 0.85
+      }
+    ],
+    "insights": [
+      {
+        "risk": "High",
+        "message": "Liability cap excludes data breach costs which could expose significant financial risk."
+      },
+      {
+        "risk": "Medium", 
+        "message": "Renewal auto-renews unless cancelled 60 days before expiry."
+      },
+      {
+        "risk": "Low",
+        "message": "Force majeure clause provides adequate protection during unforeseen events."
+      }
+    ],
+    "evidence": [
+      {
+        "source": "Section 12.2",
+        "snippet": "Total liability limited to 12 months' fees paid under this Agreement.",
+        "relevance": 0.91
+      },
+      {
+        "source": "Section 8.3",
+        "snippet": "Either party may terminate with 90 days written notice.",
+        "relevance": 0.88
+      },
+      {
+        "source": "Exhibit A",
+        "snippet": "Service availability shall be maintained at 99.9% measured monthly.",
+        "relevance": 0.86
+      }
+    ]
+  },
+  "c2": {
+    "id": "c2",
+    "name": "Network Services Agreement",
+    "parties": "TelNet & ABC Corp",
+    "start": "2023-10-10",
+    "expiry": "2025-10-10",
+    "status": "Renewal Due",
+    "risk": "High",
+    "clauses": [
+      {
+        "title": "Service Credits",
+        "summary": "Credits available for service outages exceeding 4 hours.",
+        "confidence": 0.79
+      },
+      {
+        "title": "Indemnification",
+        "summary": "Mutual indemnification with carve-outs for gross negligence.",
+        "confidence": 0.83
+      }
+    ],
+    "insights": [
+      {
+        "risk": "High",
+        "message": "No liability cap for security breaches or data loss incidents."
+      },
+      {
+        "risk": "High",
+        "message": "Automatic renewal clause with limited cancellation window."
+      }
+    ],
+    "evidence": [
+      {
+        "source": "Section 15.1",
+        "snippet": "Service credits equal to pro-rated monthly fees for each 4-hour outage period.",
+        "relevance": 0.89
+      }
+    ]
+  }
+}
